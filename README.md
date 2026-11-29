@@ -40,6 +40,10 @@ If you'd like to configure it, put [gnome.theme.css][css-main] in `~/.config/ves
 
 ## Configuration
 
+### Accent color
+
+In the theme's [CSS file][css-main] set `--option-accent-color` to one of: blue, teal, green, yellow, orange, red, pink, purple, slate.
+
 ### Nitro themes
 
 <picture>

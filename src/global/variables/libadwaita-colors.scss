@@ -3,8 +3,7 @@
 .theme-light {
 	--standalone-color-oklab: min(l, 0.5) a b;
 
-	// TODO: accent option, later support AccentColor when chrome does
-	--accent-bg-color: var(--blue-3);
+	--accent-bg-color: var(--option-accent-color, var(--accent-blue));
 	--accent-fg-color: #ffffff;
 
 	--destructive-bg-color: var(--red-3);
@@ -195,6 +194,16 @@
 	--dark-3: #3d3846;
 	--dark-4: #241f31;
 	--dark-5: #000000;
+
+	--accent-blue: #3584e4;
+	--accent-teal: #2190a4;
+	--accent-green: #3a944a;
+	--accent-yellow: #c88800;
+	--accent-orange: #ed5b00;
+	--accent-red: #e62d42;
+	--accent-pink: #d56199;
+	--accent-purple: #9141ac;
+	--accent-slate: #6f8396;
 
 	--accent-color: oklab(
 		from var(--accent-bg-color) var(--standalone-color-oklab)

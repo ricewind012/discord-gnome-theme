@@ -7,6 +7,10 @@
 @import "https://raw.githubusercontent.com/ricewind012/discord-gnome-theme/dist/dist/index.css";
 
 :root {
+	/* Accent color */
+	/* Values: blue, teal, green, yellow, orange, red, pink, purple, slate */
+	--option-accent-color: var(--accent-blue);
+
 	/* Window controls */
 	/* on/off - flex/none */
 	--titlebar-close-button: flex;
