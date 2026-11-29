@@ -1,0 +1,92 @@
+@use "controls";
+@use "typography";
+@use "util";
+
+.card_1U9V53 {
+	@include controls.card;
+
+	padding: 0;
+
+	.guildDetails_BTjcfU {
+		padding: 10px 16px;
+		margin-block-start: 24px;
+	}
+}
+
+.container_I4BhVZ {
+	border: none;
+}
+
+// hero
+.container_-6JdM0 {
+	display: none;
+}
+
+// sidebar
+.container_GQJi50 {
+	.header_GQJi50 {
+		@include util.inactive-dim;
+
+		border: none;
+		box-shadow: var(--elevation-low);
+		justify-content: center;
+		padding: var(--spacing) var(--spacing-2x);
+
+		h1 {
+			@extend %heading;
+		}
+	}
+
+	.nav_GQJi50 {
+		margin-inline: var(--spacing);
+	}
+
+	.navItem_GQJi50 {
+		display: flex;
+
+		svg {
+			display: initial;
+		}
+	}
+}
+
+.headerBar_Y0eJLL {
+	background-color: var(--window-bg-color);
+	block-size: unset;
+	padding-block: var(--spacing);
+	padding-inline-start: calc(var(--icon-button-size) + var(--spacing-2x));
+	padding-inline-end: var(--chat-header-right-padding);
+
+	&::after {
+		background: none;
+		box-shadow: var(--elevation-low);
+	}
+
+	.container_uP9HND {
+		block-size: unset;
+	}
+
+	.icon_Y0eJLL {
+		display: none;
+	}
+
+	.searchIcon_B1ffsk {
+		@include controls.icon-button($name: "loupe-large");
+		@include util.inactive-dim;
+
+		cursor: pointer;
+		margin: 0;
+		max-inline-size: unset;
+	}
+
+	.search_B1ffsk {
+		inset-inline-start: var(--spacing);
+		position: absolute;
+	}
+
+	.tabs_uP9HND {
+		@include util.inactive-dim;
+
+		block-size: unset;
+	}
+}

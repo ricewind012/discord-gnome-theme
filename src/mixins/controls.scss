@@ -57,7 +57,7 @@ $toast_fg_color: white;
 		font: inherit;
 	}
 
-	svg {
+	:where(& svg) {
 		display: none;
 	}
 }
